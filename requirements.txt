@@ -1,0 +1,4 @@
+scapy>=2.7.0
+watchdog>=6.0.0
+PyYAML>=6.0.1
+influxdb-client>=1.36.1

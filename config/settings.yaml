@@ -1,0 +1,19 @@
+# WATCHDOG - Core Configuration File
+# ----------------------------------------------------
+
+network:
+  # The default subnet your UI will try to scan
+  default_range: "192.168.1.1/24"
+
+security:
+  # Deep Packet Inspection - Ports to check for vulnerabilities
+  # 22 (SSH), 80 (HTTP), 443 (HTTPS), 3389 (RDP)
+  scan_ports: [22, 80, 443, 3389]
+
+  # AUTHORIZED DEVICES (The "Allowlist")
+  # Any MAC address NOT on this list will be flagged as a "Rogue Device".
+  # Replace these examples with the actual MAC addresses of your phone, PC, and router.
+  known_macs:
+    - "00:1A:2B:3C:4D:5E"  # Example: My Desktop
+    - "AA:BB:CC:DD:EE:FF"  # Example: My iPhone
+    - "11:22:33:44:55:66"  # Example: Home Router
